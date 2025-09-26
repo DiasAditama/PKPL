@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Testimoni | Rute Malang</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="navbar">
+      <h1><a href="../index.html" class="active">Rute Malang</a></h1>
+      <ul>
+        <li><a href="../Code/tour.html">TOUR</a></li>
+        <li><a href="../Code/tentangKami.html">TENTANG KAMI</a></li>
+        <li><a href="../Code/testimoni.html" class="active">TESTIMONI</a></li>
+        <li><a href="#">FASILITAS</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="testimoni">
+    <h2>Testimoni</h2>
+    <p><strong>Inilah kata mereka tentang layanan yang kami berikan</strong></p>
+
+    <!-- Form untuk kirim testimoni -->
+    <div class="form-container">
+      <form id="formTestimoni">
+        <input type="text" id="nama" name="nama" placeholder="Nama" required />
+        <input type="text" id="paket_liburan" name="paket_liburan" placeholder="Paket Liburan" required />
+        <input type="email" id="email" name="email" placeholder="Email" required />
+        <textarea id="isi_testimoni" name="isi_testimoni" placeholder="Testimoni" required></textarea>
+        <button type="submit">Kirim Testimoni</button>
+      </form>
+    </div>
+
+    <!-- Daftar testimoni tampil di sini -->
+    <div id="listTestimoni" class="testimoni-list"></div>
+
+  </main>
+
+  <footer>
+    <p>© 2024 Rute Malang</p>
+  </footer>
+
+  <!-- Diperbaiki: letakkan JS di bawah agar semua elemen HTML sudah dimuat -->
+ <script src="sceipts.js" defer></script>
+
+</body>
+</html>
